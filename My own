@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+
+<html lang="id">
+
+<head>
+
+  <meta charset="UTF-8">
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Landing Page Arsitek - Syahrullah Dewang</title>
+
+  <style>
+
+    body {
+
+      font-family: Arial, sans-serif;
+
+      margin: 0;
+
+      padding: 0;
+
+      background-color: #f9f9f9;
+
+      color: #333;
+
+    }
+
+    header {
+
+      background: linear-gradient(to right, #1d3557, #457b9d);
+
+      color: white;
+
+      padding: 40px 20px;
+
+      text-align: center;
+
+    }
+
+    header h1 {
+
+      margin: 0;
+
+      font-size: 2.5em;
+
+    }
+
+    header p {
+
+      font-size: 1.2em;
+
+    }
+
+    section {
+
+      padding: 40px 20px;
+
+      max-width: 1000px;
+
+      margin: auto;
+
+    }
+
+    .about, .services, .portfolio, .contact {
+
+      margin-bottom: 40px;
+
+    }
+
+    h2 {
+
+      color: #1d3557;
+
+      margin-bottom: 20px;
+
+    }
+
+    .services ul {
+
+      list-style: none;
+
+      padding: 0;
+
+    }
+
+    .services li {
+
+      padding: 10px 0;
+
+    }
+
+    .portfolio-grid {
+
+      display: grid;
+
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+
+      gap: 20px;
+
+    }
+
+    .portfolio-grid img {
+
+      width: 100%;
+
+      border-radius: 10px;
+
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+
+    }
+
+    .contact p {
+
+      margin: 10px 0;
+
+      font-size: 1.1em;
+
+    }
+
+    .whatsapp-btn {
+
+      display: inline-block;
+
+      background: #25D366;
+
+      color: white;
+
+      padding: 12px 20px;
+
+      border-radius: 8px;
+
+      text-decoration: none;
+
+      font-weight: bold;
+
+    }
+
+    footer {
+
+      text-align: center;
+
+      padding: 20px;
+
+      background-color: #1d3557;
+
+      color: white;
+
+      margin-top: 40px;
+
+    }
+
+  </style>
+
+</head>
+
+<body>
+
+  <header>
+
+    <h1>Syahrullah Dewang</h1>
+
+    <p>Arsitek | Cipta Jaya Ideatama Jayakarta</p>
+
+  </header>
+
+
+
+  <section class="about">
+
+    <h2>Tentang Saya</h2>
+
+    <p>Saya, <strong>Syahrullah Dewang</strong>, adalah seorang arsitek berpengalaman sejak tahun 2007 hingga sekarang. Bersama perusahaan <strong>Cipta Jaya Ideatama Jayakarta</strong>, saya telah mengerjakan berbagai proyek rumah tinggal, perumahan, dan apartemen di berbagai kota di Indonesia, seperti Banda Aceh, Medan, Jakarta, Bandung, Makassar, dan Jayapura.</p>
+
+  </section>
+
+
+
+  <section class="services">
+
+    <h2>Layanan</h2>
+
+    <ul>
+
+      <li>🏠 Desain Rumah Tinggal & Perumahan</li>
+
+      <li>🏢 Desain Apartemen & Bangunan Komersial</li>
+
+      <li>🛠️ Renovasi & Redesign Interior</li>
+
+      <li>📐 Konsultasi Arsitektur & Estimasi Biaya</li>
+
+    </ul>
+
+  </section>
+
+
+
+  <section class="portfolio">
+
+    <h2>Portofolio</h2>
+
+    <div class="portfolio-grid">
+
+      <img src="https://images.unsplash.com/photo-1568605114967-8130f3a36994" alt="Rumah Modern">
+
+      <img src="https://images.unsplash.com/photo-1599423300746-b62533397364" alt="Apartemen Modern">
+
+      <img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c" alt="Desain Interior">
+
+    </div>
+
+  </section>
+
+
+
+  <section class="contact">
+
+    <h2>Hubungi Saya</h2>
+
+    <p>📱 HP/WhatsApp: <a class="whatsapp-btn" href="https://wa.me/6281110006476" target="_blank">0811-1000-6476</a></p>
+
+    <p>📧 Email: <a href="mailto:ideatama.ind@gmail.com">ideatama.ind@gmail.com</a></p>
+
+  </section>
+
+
+
+  <footer>
+
+    <p>&copy; 2025 Syahrullah Dewang - Cipta Jaya Ideatama Jayakarta</p>
+
+  </footer>
+
+</body>
+
+</html>
+
